@@ -1,3 +1,45 @@
+# BloqParty
+
+> **Layer:** Institutional / Governance  
+> **Status:** Experimental Branch  
+> **Audience:** Governance designers, civic technologists, movement builders, organizational experimenters  
+> **Related:** `hopeful-party`, `git-for-governance`, `company`, `nousonet`
+
+## What this repo is
+BloqParty appears to be an experimental governance or organizational concept within the HopefulVision ecosystem. It may represent a specific social, communal, political, or coordination pattern distinct from, but adjacent to, the broader framing of Hopeful Party.
+
+This repo should be treated as a specialized institutional experiment unless and until its boundary is defined more explicitly.
+
+## Why it exists
+Large ecosystems often need room for alternate organizational forms, pilot structures, and experimental governance expressions that are more specific than umbrella civic frameworks. BloqParty exists to explore one such possible form.
+
+It may function as a sandbox for community coordination, playful governance, or a distinct branch of collective organization.
+
+## What BloqParty is not
+BloqParty is **not**:
+- the main civic and political umbrella, which belongs to `hopeful-party`
+- the broader governance-process layer, which belongs to `git-for-governance`
+- the general company/institutional overview repo, which belongs to `company`
+
+BloqParty is the **specialized or experimental organizational branch**, pending sharper definition.
+
+## How it fits the ecosystem
+This repo connects most directly to:
+- `hopeful-party`, which provides the broader civic umbrella
+- `git-for-governance`, which provides process and governance-pattern logic
+- `company`, which may offer institutional context
+- `nousonet`, if BloqParty includes place-based or social coordination experiments
+
+## Start here
+- `README.md`
+- `BloqParty_Master_Index.md`
+
+## Current maturity
+- experimental branch
+- organizational concept exploration
+- boundary still emerging
+
+
 # BloqParty: Consciousness-First Event Orchestration Platform
 
 ## Core Architecture Document v1.0
